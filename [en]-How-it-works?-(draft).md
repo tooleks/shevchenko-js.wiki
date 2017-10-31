@@ -1,0 +1,1 @@
+The library uses a set of rules from the [repository](https://github.com/tooleks/shevchenko-rules) to inflect first, middle and last names.
