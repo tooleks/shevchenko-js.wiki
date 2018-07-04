@@ -63,7 +63,7 @@ HTTP
 
 ```HTTP
 POST  HTTP/1.1
-Host: localhost:8080
+Host: localhost:8000
 Content-Type: application/json
 
 {"person":{"gender":"male","lastName":"Шевченко","firstName":"Тарас","middleName":"Григорович"},"caseName":"vocative"}
@@ -73,7 +73,7 @@ cURL
 
 ```bash
 curl -X POST \
-  http://localhost:8080/ \
+  http://localhost:8000/ \
   -H 'content-type: application/json' \
   -d '{"person":{"gender":"male","lastName":"Шевченко","firstName":"Тарас","middleName":"Григорович"},"caseName":"vocative"}'
 ```
