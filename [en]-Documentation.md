@@ -42,7 +42,7 @@ var shevchenko = require("shevchenko");
 #### Browser
 
 ```HTML
-<script type="text/javascript" src="/path/to/shevchenko/dist/bundle/shevchenko.min.js"></script>
+<script type="text/javascript" src="/path/to/shevchenko/dist/shevchenko.umd.min.js"></script>
 ```
 
 ### Usage In Other Programming Languages
