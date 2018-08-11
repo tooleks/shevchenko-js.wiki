@@ -57,7 +57,7 @@ PORT=8080 node ./node_modules/shevchenko/examples/shevchenko-microservice.js
 
 For a production environment, it's better to use process manager, for example, [PM2](http://pm2.keymetrics.io). 
 
-* Send `HTTP` `POST` request `http://localhost:8080`, to inflect the person's first, middle and last names.
+* Send `HTTP` `POST` request `http://localhost:8080`, to inflect the anthroponym.
 
 HTTP
 
@@ -75,5 +75,5 @@ cURL
 curl -X POST \
   http://localhost:8000/ \
   -H 'content-type: application/json' \
-  -d '{"person":{"gender":"male","lastName":"Шевченко","firstName":"Тарас","middleName":"Григорович"},"caseName":"vocative"}'
+  -d '{"anthroponym":{"gender":"male","lastName":"Шевченко","firstName":"Тарас","middleName":"Григорович"},"caseName":"vocative"}'
 ```
