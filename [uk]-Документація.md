@@ -1,27 +1,27 @@
 ### Використання
 
 ```JavaScript
-var person = {
+var anthroponym = {
     gender: "male", // or "female"
     firstName: "Тарас",
     middleName: "Григорович",
     lastName: "Шевченко"
 };
 
-var result = shevchenko.inVocative(person);
+var result = shevchenko.inVocative(anthroponym);
 
 console.log(result); // {gender: "male", firstName: "Тарасе", middleName: "Григоровичу", lastName: "Шевченку"}
 ```
 
 #### Доступні методи
 
-- `shevchenko.inNominative(person)` - провідміняти в називному відмінку;
-- `shevchenko.inGenitive(person)`- провідміняти в родовому відмінку;
-- `shevchenko.inDative(person)`- провідміняти в давальному відмінку;
-- `shevchenko.inAccusative(person)`- провідміняти в знахідному відмінку;
-- `shevchenko.inAblative(person)`- провідміняти в орудному відмінку;
-- `shevchenko.inLocative(person)`- провідміняти в місцевому відмінку;
-- `shevchenko.inVocative(person)`- провідміняти в кличному відмінку.
+- `shevchenko.inNominative(anthroponym)` - провідміняти в називному відмінку;
+- `shevchenko.inGenitive(anthroponym)`- провідміняти в родовому відмінку;
+- `shevchenko.inDative(anthroponym)`- провідміняти в давальному відмінку;
+- `shevchenko.inAccusative(anthroponym)`- провідміняти в знахідному відмінку;
+- `shevchenko.inAblative(anthroponym)`- провідміняти в орудному відмінку;
+- `shevchenko.inLocative(anthroponym)`- провідміняти в місцевому відмінку;
+- `shevchenko.inVocative(anthroponym)`- провідміняти в кличному відмінку.
 
 ### Встановлення
 
@@ -66,7 +66,7 @@ POST  HTTP/1.1
 Host: localhost:8000
 Content-Type: application/json
 
-{"person":{"gender":"male","lastName":"Шевченко","firstName":"Тарас","middleName":"Григорович"},"caseName":"vocative"}
+{"anthroponym":{"gender":"male","lastName":"Шевченко","firstName":"Тарас","middleName":"Григорович"},"caseName":"vocative"}
 ```
 
 cURL
@@ -75,5 +75,5 @@ cURL
 curl -X POST \
   http://localhost:8000/ \
   -H 'content-type: application/json' \
-  -d '{"person":{"gender":"male","lastName":"Шевченко","firstName":"Тарас","middleName":"Григорович"},"caseName":"vocative"}'
+  -d '{"anthroponym":{"gender":"male","lastName":"Шевченко","firstName":"Тарас","middleName":"Григорович"},"caseName":"vocative"}'
 ```
