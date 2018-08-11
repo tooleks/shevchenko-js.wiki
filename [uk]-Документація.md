@@ -10,7 +10,7 @@ var person = {
 
 var result = shevchenko.inVocative(person);
 
-console.log(result); // {firstName: 'Тарасе', middleName: 'Григоровичу', lastName: 'Шевченку'}
+console.log(result); // {gender: "male", firstName: "Тарасе", middleName: "Григоровичу", lastName: "Шевченку"}
 ```
 
 #### Доступні методи
