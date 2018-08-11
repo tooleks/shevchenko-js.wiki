@@ -1,27 +1,27 @@
 ### Usage
 
 ```JavaScript
-var person = {
+var anthroponym = {
     gender: "male", // or "female"
     firstName: "Тарас",
     middleName: "Григорович",
     lastName: "Шевченко"
 };
 
-var result = shevchenko.inVocative(person);
+var result = shevchenko.inVocative(anthroponym);
 
 console.log(result); // {gender: "male", firstName: "Тарасе", middleName: "Григоровичу", lastName: "Шевченку"}
 ```
 
 #### Available methods
 
-- `shevchenko.inNominative(person)` - inflect in nominative case;
-- `shevchenko.inGenitive(person)`- inflect in genitive case;
-- `shevchenko.inDative(person)`- inflect in dative case;
-- `shevchenko.inAccusative(person)`- inflect in accusative case;
-- `shevchenko.inAblative(person)`- inflect in ablative case;
-- `shevchenko.inLocative(person)`- inflect in locative case;
-- `shevchenko.inVocative(person)`- inflect in vocative case.
+- `shevchenko.inNominative(anthroponym)` - inflect in nominative case;
+- `shevchenko.inGenitive(anthroponym)`- inflect in genitive case;
+- `shevchenko.inDative(anthroponym)`- inflect in dative case;
+- `shevchenko.inAccusative(anthroponym)`- inflect in accusative case;
+- `shevchenko.inAblative(anthroponym)`- inflect in ablative case;
+- `shevchenko.inLocative(anthroponym)`- inflect in locative case;
+- `shevchenko.inVocative(anthroponym)`- inflect in vocative case.
 
 ### Installing
 
@@ -66,7 +66,7 @@ POST  HTTP/1.1
 Host: localhost:8000
 Content-Type: application/json
 
-{"person":{"gender":"male","lastName":"Шевченко","firstName":"Тарас","middleName":"Григорович"},"caseName":"vocative"}
+{"anthroponym":{"gender":"male","lastName":"Шевченко","firstName":"Тарас","middleName":"Григорович"},"caseName":"vocative"}
 ```
 
 cURL
