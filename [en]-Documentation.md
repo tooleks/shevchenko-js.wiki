@@ -16,7 +16,7 @@ const shevchenko = require("shevchenko");
 #### Browser
 
 ```HTML
-<script type="text/javascript" src="/path/to/shevchenko/dist/shevchenko.umd.min.js"></script>
+<script type="text/javascript" src="/path/to/shevchenko/dist/shevchenko.bundle.min.js"></script>
 ```
 
 ### Usage
