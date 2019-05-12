@@ -10,7 +10,7 @@ npm install --save shevchenko
 #### Node.js
 
 ```JavaScript
-const shevchenko = require('shevchenko');
+const shevchenko = require("shevchenko");
 ```
 
 #### Браузер
@@ -23,15 +23,15 @@ const shevchenko = require('shevchenko');
 
 ```JavaScript
 const anthroponym = {
-    gender: 'male', // or 'female'
-    firstName: 'Тарас',
-    middleName: 'Григорович',
-    lastName: 'Шевченко'
+    gender: "male", // or "female"
+    firstName: "Тарас",
+    middleName: "Григорович",
+    lastName: "Шевченко"
 };
 
 const result = shevchenko.inVocative(anthroponym);
 
-console.log(result); // {gender: "male", firstName: "Тарасе", middleName: "Григоровичу", lastName: "Шевченку"}
+console.log(result); // { firstName: "Тарасе", middleName: "Григоровичу", lastName: "Шевченку" }
 ```
 
 #### Доступні методи
