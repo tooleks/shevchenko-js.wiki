@@ -43,7 +43,3 @@ console.log(result); // { firstName: "Тарасе", middleName: "Григоро
 - `shevchenko.inAblative(anthroponym)`- inflect in ablative case;
 - `shevchenko.inLocative(anthroponym)`- inflect in locative case;
 - `shevchenko.inVocative(anthroponym)`- inflect in vocative case.
-
-### Usage In Other Programming Languages
-
-You can use the library in other programming languages by using prebuilt microservice that will be available via HTTP protocol. See the microservice implementation [here](https://github.com/tooleks/shevchenko-js/tree/master/examples/microservice).
