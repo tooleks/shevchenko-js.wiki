@@ -43,7 +43,3 @@ console.log(result); // { firstName: "Тарасе", middleName: "Григоро
 - `shevchenko.inAblative(anthroponym)`- провідміняти в орудному відмінку;
 - `shevchenko.inLocative(anthroponym)`- провідміняти в місцевому відмінку;
 - `shevchenko.inVocative(anthroponym)`- провідміняти в кличному відмінку.
-
-### Використання в інших мовах програмування
-
-Для використання бібліотеки в інших мовах програмування можна скористатися підготовленим мікросервісом, який доступний через HTTP протокол. Див. приклад реалізованого мікросервісу [тут](https://github.com/tooleks/shevchenko-js/tree/master/examples/microservice).
