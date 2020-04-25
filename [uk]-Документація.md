@@ -10,28 +10,28 @@ npm install --save shevchenko
 #### Node.js
 
 ```JavaScript
-const shevchenko = require("shevchenko");
+const shevchenko = require('shevchenko');
 ```
 
 #### Браузер
 
 ```HTML
-<script type="text/javascript" src="/path/to/shevchenko/dist/shevchenko.bundle.min.js"></script>
+<script type="text/javascript" src="/path/to/shevchenko.min.js"></script>
 ```
 
 ### Використання
 
 ```JavaScript
 const anthroponym = {
-    gender: "male", // or "female"
-    firstName: "Тарас",
-    middleName: "Григорович",
-    lastName: "Шевченко"
+    gender: 'male', // or 'female'
+    firstName: 'Тарас',
+    middleName: 'Григорович',
+    lastName: 'Шевченко'
 };
 
 const result = shevchenko.inVocative(anthroponym);
 
-console.log(result); // { firstName: "Тарасе", middleName: "Григоровичу", lastName: "Шевченку" }
+console.log(result); // { gender: 'male', firstName: 'Тарасе', middleName: 'Григоровичу', lastName: 'Шевченку' }
 ```
 
 #### Доступні методи
