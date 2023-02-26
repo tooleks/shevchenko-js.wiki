@@ -2,7 +2,7 @@
 
 ```TypeScript
 shevchenko.inNominative(input: DeclensionInput): Promise<DeclensionOutput>; // Провідміняти в називному відмінку
-shevchenko.inGenitive(input: DeclensionInput): Promise<DeclensionOutput>;    // Провідміняти в родовому відмінку
+shevchenko.inGenitive(input: DeclensionInput): Promise<DeclensionOutput>;   // Провідміняти в родовому відмінку
 shevchenko.inDative(input: DeclensionInput): Promise<DeclensionOutput>;     // Провідміняти в давальному відмінку
 shevchenko.inAccusative(input: DeclensionInput): Promise<DeclensionOutput>; // Провідміняти в знахідному відмінку
 shevchenko.inAblative(input: DeclensionInput): Promise<DeclensionOutput>;   // Провідміняти в орудному відмінку
