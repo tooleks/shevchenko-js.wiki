@@ -1,3 +1,10 @@
+## Типи даних
+
+```TypeScript
+shevchenko.GrammaticalGender.MASCULINE; // Чоловічий граматичний рід
+shevchenko.GrammaticalGender.FEMININE;  // Жіночий граматичний рід
+```
+
 ## Функції відмінювання
 
 ```TypeScript
