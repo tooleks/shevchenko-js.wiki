@@ -1,9 +1,3 @@
-## Типи даних
-
-```TypeScript
-shevchenko.GrammaticalGender.MASCULINE; // Чоловічий граматичний рід
-shevchenko.GrammaticalGender.FEMININE;  // Жіночий граматичний рід
-```
 
 ## Функції відмінювання
 
@@ -15,6 +9,13 @@ shevchenko.inAccusative(input: DeclensionInput): Promise<DeclensionOutput>; // �
 shevchenko.inAblative(input: DeclensionInput): Promise<DeclensionOutput>;   // Провідміняти в орудному відмінку
 shevchenko.inLocative(input: DeclensionInput): Promise<DeclensionOutput>;   // Провідміняти в місцевому відмінку
 shevchenko.inVocative(input: DeclensionInput): Promise<DeclensionOutput>;   // Провідміняти в кличному відмінку
+```
+
+## Типи
+
+```TypeScript
+shevchenko.GrammaticalGender.MASCULINE; // Чоловічий граматичний рід
+shevchenko.GrammaticalGender.FEMININE;  // Жіночий граматичний рід
 ```
 
 ## Додаткові функції
