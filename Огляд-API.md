@@ -9,3 +9,9 @@ shevchenko.inAblative(input: DeclensionInput): Promise<DeclensionOutput>;   // �
 shevchenko.inLocative(input: DeclensionInput): Promise<DeclensionOutput>;   // Провідміняти в місцевому відмінку
 shevchenko.inVocative(input: DeclensionInput): Promise<DeclensionOutput>;   // Провідміняти в кличному відмінку
 ```
+
+## Додаткові функції
+
+```TypeScript
+shevchenko.detectGender(anthroponym: Anthroponym): Promise<GrammaticalGender|null>; // Визначити граматичний рід антропоніма
+```
