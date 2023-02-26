@@ -13,5 +13,5 @@ shevchenko.inVocative(input: DeclensionInput): Promise<DeclensionOutput>;   // �
 ## Додаткові функції
 
 ```TypeScript
-shevchenko.detectGender(anthroponym: Anthroponym): Promise<GrammaticalGender|null>; // Визначити граматичний рід антропоніма
+shevchenko.detectGender(anthroponym: Anthroponym): Promise<GrammaticalGender | null>; // Визначити граматичний рід антропоніма
 ```
