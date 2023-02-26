@@ -11,7 +11,7 @@ shevchenko.inLocative(input: DeclensionInput): Promise<DeclensionOutput>;   // �
 shevchenko.inVocative(input: DeclensionInput): Promise<DeclensionOutput>;   // Провідміняти в кличному відмінку
 ```
 
-## Типи
+## Додаткові константи
 
 ```TypeScript
 shevchenko.GrammaticalGender.MASCULINE; // Чоловічий граматичний рід
