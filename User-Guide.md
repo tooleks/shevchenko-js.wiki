@@ -4,7 +4,7 @@ JavaScript library for declension of Ukrainian anthroponyms
 
 ## Links
 
-* [Try it out](https://shevchenko-js.tooleks.com/en-US)
+* Try it out: [Українська](https://shevchenko-js.tooleks.com/en-US) / [English](https://shevchenko-js.tooleks.com/en-US)
 * [API specification](https://shevchenko-js.tooleks.com/api-spec)
 
 ## User Guide
