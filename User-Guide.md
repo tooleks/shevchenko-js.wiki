@@ -54,6 +54,8 @@ To import the library's minified UMD bundle directly into your HTML, simply incl
 This example shows how to use the library to decline Ukrainian anthroponyms. The example code takes an input object that includes grammatical gender, given name, patronymic name, and family name of a person. Then, it passes the input object to the `shevchenko.inVocative()` method, which returns the declined version of the input object in vocative case. Finally, it logs the output object to the console.
 
 ```JavaScript
+const shevchenko = require('shevchenko');
+
 async function main() {
   const input = {
     gender: 'masculine', // Grammatical gender: 'masculine' or 'feminine'.
@@ -75,6 +77,8 @@ main().catch((error) => console.error(error));
 This example shows how to use the library to automatically detect the grammatical gender of a Ukrainian anthroponym. The example code takes an input object that includes given name, patronymic name, and family name of a person. Then, it passes the input object to the `shevchenko.detectGender()` method, which returns the detected gender of the input object. If the method fails to detect the grammatical gender, it throws an error. Finally, it logs the declined version of the input object in vocative case to the console.
 
 ```JavaScript
+const shevchenko = require('shevchenko');
+
 async function main() {
   const anthroponym = {
     givenName: 'Тарас',
