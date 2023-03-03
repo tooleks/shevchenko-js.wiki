@@ -41,7 +41,7 @@ import * as shevchenko from 'shevchenko';
 
 #### UMD
 
-To import the library's minified UMD bundle directly into your HTML, simply include the following script tag in your HTML code:
+To import the library as a UMD bundle, simply include the following script tag in your HTML code:
 
 ```HTML
 <‍script type="text/javascript" src="https://unpkg.com/shevchenko"><‍/script>
