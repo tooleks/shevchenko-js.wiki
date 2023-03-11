@@ -1,6 +1,6 @@
 ## Migration v2 → v3
 
-This section lists the breaking changes required to migrate to v3.
+This section describes the breaking changes required to migrate to v3.
 
 ### Changes to declension functions
 
